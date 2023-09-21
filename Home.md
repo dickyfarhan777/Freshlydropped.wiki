@@ -2,7 +2,7 @@ HiFi Freshly Dropped
 ![HI FI Freshly Dropped](https://github.com/dickyfarhan777/Freshlydropped/assets/111647916/e99f3ee4-6772-48d4-ae12-de5d8f531d24)
 
 Prototype Freshly Dropped
-![Prototype Freshly Dropped](https://github.com/dickyfarhan777/Freshlydropped/assets/111647916/edea3997-4657-4663-9a5b-9b22b866b5c8)
+![Prototype Freshly Dropped](https://github.com/dickyfarhan777/Freshlydropped/assets/111647916/88a237e8-bbdc-45f4-8693-7b105754d75f)
 
 Wireframe Freshly Dropped
 ![Freshly Dropped Wireframe](https://github.com/dickyfarhan777/Freshlydropped/assets/111647916/1b51a2e5-f7e7-4895-9efb-1d8ae284ff5a)
